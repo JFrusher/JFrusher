@@ -15,10 +15,10 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # Blueprint palette: navy dots, cyan snake.
+          # Blueprint palette: white ink on blueprint blue.
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#7fd4ff&color_dots=#0f2347,#1e4d8f,#3a6fb8,#5c93d6,#9cc6f0
-            dist/snake-light.svg?color_snake=#0a2a5e&color_dots=#e8f1ff,#9cc6f0,#5c93d6,#1e4d8f,#0a2a5e
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f3f6fa&color_dots=#173f74,#2a5c9e,#4b7bbd,#7fa3d4,#c3d4ec
+            dist/snake-light.svg?color_snake=#1f4f8f&color_dots=#e6edf6,#b4c8e4,#7fa3d4,#4b7bbd,#1f4f8f
 
       # Published to its own branch so the daily image never lands in main's history.
       - uses: crazy-max/ghaction-github-pages@v4

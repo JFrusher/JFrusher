@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="28" viewBox="0 0 860 28" role="presentation">
-  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7fd4ff"/></marker></defs>
-  <line x1="6" y1="4" x2="6" y2="24" stroke="#7fd4ff"/><line x1="854" y1="4" x2="854" y2="24" stroke="#7fd4ff"/>
-  <line x1="8" y1="14" x2="852" y2="14" stroke="#7fd4ff" stroke-width="1.2" stroke-dasharray="10 6" marker-start="url(#a)" marker-end="url(#a)"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="1.2s" repeatCount="indefinite"/></line>
-</svg>

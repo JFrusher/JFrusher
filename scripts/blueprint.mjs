@@ -33,7 +33,7 @@ export function sheet(width, height, body, label) {
 <radialGradient id="vignette" cx="50%" cy="45%" r="75%"><stop offset="60%" stop-color="#0b2346" stop-opacity="0"/><stop offset="100%" stop-color="#0b2346" stop-opacity="0.45"/></radialGradient>
 <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.09 0"/></filter>
 <filter id="mottle" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="3" seed="3"/><feColorMatrix values="0 0 0 0 0.05  0 0 0 0 0.14  0 0 0 0 0.28  0 0 0 0.55 0"/></filter>
-<filter id="pen" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter>
+<filter id="pen" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="1" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0.8"/></filter>
 <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1.5L10 5L0 8.5" fill="none" stroke="${INK}" stroke-width="1.2"/></marker>
 </defs>
 <rect width="${width}" height="${height}" fill="${PAPER}"/>

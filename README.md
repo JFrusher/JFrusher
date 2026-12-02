@@ -2,21 +2,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:0a2a5e,100:1e4d8f&height=220&text=Jacob%20Frusher&fontColor=e8f1ff&fontSize=60&fontAlignY=38&desc=Mechanical%20with%20Biomedical%20Engineering%20%C2%B7%20Southampton&descAlignY=58&descSize=18&animation=fadeIn" alt="Jacob Frusher" width="100%" />
+<img src="assets/header.svg" alt="Jacob Frusher. MEng Mechanical with Biomedical Engineering, University of Southampton, 2023 to 2028. Process engineer by day; simulations, signal chains and small tools by night." width="860" />
 
-<a href="https://github.com/JFrusher"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=7FD4FF&center=true&vCenter=true&width=640&lines=Process+engineer+by+day;Simulations%2C+signal+chains+%26+tools+by+night;Loosehead+prop+on+the+side" alt="Process engineer by day. Simulations, signal chains and tools by night. Loosehead prop on the side." /></a>
+[LinkedIn](https://www.linkedin.com/in/jacob-frusher-44333124b/) · [Email](mailto:jacob@frusher.co.uk)
 
-<a href="https://www.linkedin.com/in/jacob-frusher-44333124b/"><img src="https://img.shields.io/badge/LinkedIn-0a2a5e?style=for-the-badge&logo=linkedin&logoColor=e8f1ff" alt="LinkedIn" /></a>
-<a href="mailto:jacob@frusher.co.uk"><img src="https://img.shields.io/badge/Email-0a2a5e?style=for-the-badge&logo=maildotru&logoColor=e8f1ff" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=jfrusher&label=views&color=0a2a5e&style=for-the-badge" alt="Profile views" />
-
-<br /><br />
-
-<img src="assets/terminal.svg" alt="whoami: Jacob Frusher, MEng Mechanical with Biomedical Engineering at Southampton (2023 to 2028). On placement in OSAT process engineering at Custom Interconnect (June 2026 to June 2027); simulations, signal chains and small tools at night. Dissertation 95% and best poster in cohort. Loosehead prop." width="860" />
+<img src="assets/specs.svg" alt="Specifications: Jacob Frusher. MEng Mechanical with Biomedical Engineering, University of Southampton, 2023 to 2028. Placement in OSAT process engineering at Custom Interconnect, June 2026 to June 2027. Dissertation on a PBPK-ABM tumour model, 2026: 95%, best poster in cohort. Off hours: simulations, signal chains, small tools. Loosehead prop." width="860" />
 
 </div>
-
-<img src="assets/divider.svg" alt="" width="100%" />
 
 ## What I build
 
@@ -108,8 +100,6 @@ Research benches: small projects to test an idea or see how far something goes.
 </details>
 <!-- PROJECTS:END -->
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## Right now
 
 <!-- NOW:START -->
@@ -130,8 +120,6 @@ _Refreshed nightly._
 <div align="center">
 <img src="assets/timeline.svg" alt="2023: started MEng Mechanical with Biomedical Engineering at Southampton. 2026: dissertation on a PBPK-ABM tumour model, 95% and best poster in cohort. June 2026 to June 2027: OSAT process engineering placement at Custom Interconnect. 2028: expected graduation." width="860" />
 </div>
-
-<img src="assets/divider.svg" alt="" width="100%" />
 
 ## The numbers
 
@@ -164,8 +152,6 @@ _Refreshed nightly._
 <div align="center"><img src="github-metrics.svg" alt="Detailed GitHub metrics for JFrusher" /></div>
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## Land the lander
 
 Everyone who visits flies the same lunar lander. Each issue you open is one move, and a bot steps the physics, redraws the board and replies. Touch down on the pad slower than 3 down and 1.5 sideways to land.
@@ -174,7 +160,7 @@ Everyone who visits flies the same lunar lander. Each issue you open is one move
 
 <img src="assets/lander.svg" alt="The current lunar lander game board" width="620" />
 
-| [⬅️ left](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20left&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [⬆️ up](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20up&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [⏸️ coast](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20coast&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [➡️ right](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20right&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) |
+| [left](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20left&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [up](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20up&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [coast](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20coast&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) | [right](https://github.com/JFrusher/JFrusher/issues/new?title=lander%3A%20right&body=Press%20%22Create%22%20to%20send%20the%20move.%20A%20bot%20replies%20and%20closes%20the%20issue.) |
 | :---: | :---: | :---: | :---: |
 | −1.5 vx · 5 fuel | +2.5 vy · 10 fuel | gravity only | +1.5 vx · 5 fuel |
 
@@ -187,11 +173,9 @@ Opening an issue titled `lander: up` (or `left`, `right`, `coast`) runs [`lander
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## Off the clock
 
 - I play loosehead prop.
 - Cricket has Cricsheet and football has StatsBomb, but rugby union has no open event data. [RADL](https://github.com/JFrusher/RADL) is my attempt at the schema, and [phase-trace](https://github.com/JFrusher/phase-trace) is the fun way to draw a possession.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:1e4d8f,100:0a2a5e&height=120" alt="" width="100%" />
+<div align="center"><img src="assets/footer.svg" alt="Title block: Profile of J. Frusher." width="860" /></div>

@@ -45,11 +45,6 @@ function header() {
     dimension(520, 165, 780, 165, 100, '280 – 300'),
     dimension(650, 103, 650, 227, 170, 'Ø 185 – 197'),
 
-    '<path d="M575 100Q585 120 590 136" fill="none" stroke-width="0.8"/>',
-    text(566, 96, '10', { cls: 'h', size: 18 }),
-    '<path d="M722 92Q705 110 690 126" fill="none" stroke-width="0.8"/>',
-    text(724, 90, '12', { cls: 'h', size: 18 }),
-
     text(W - 40, 294, 'size 5 ball, as seen by a loosehead (rarely)', { size: 11, anchor: 'end' })
   ];
   out('header.svg', sheet(W, 320, body.join('\n'), 'Jacob Frusher. MEng Mechanical with Biomedical Engineering, University of Southampton, 2023 to 2028. Process engineer by day; simulations, signal chains and small tools by night. Drawn as a blueprint with a dimensioned rugby ball.'));
