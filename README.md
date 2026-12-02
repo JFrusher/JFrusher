@@ -128,7 +128,7 @@ _Refreshed nightly._
 ## The path so far
 
 <div align="center">
-<img src="assets/timeline.svg" alt="2023: started MEng Mechanical with Biomedical Engineering at Southampton. Dissertation on a PBPK-ABM tumour model: 95% and best poster in cohort. June 2026 to June 2027: OSAT process engineering placement at Custom Interconnect. 2028: expected graduation." width="860" />
+<img src="assets/timeline.svg" alt="2023: started MEng Mechanical with Biomedical Engineering at Southampton. 2026: dissertation on a PBPK-ABM tumour model, 95% and best poster in cohort. June 2026 to June 2027: OSAT process engineering placement at Custom Interconnect. 2028: expected graduation." width="860" />
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
