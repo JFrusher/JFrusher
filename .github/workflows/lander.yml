@@ -1,0 +1,51 @@
+name: Lander
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One move at a time. shortcut: GitHub keeps only one pending run per group, so a third move
+# arriving while one runs cancels the waiting one (its issue stays open, unanswered). Fine at
+# profile traffic; switch to a queue if it ever gets busy.
+concurrency:
+  group: lander
+  cancel-in-progress: false
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'lander:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # The title is untrusted: the script reads it from the event file, never from the shell.
+      - name: Play the move
+        run: node scripts/lander.mjs > "$RUNNER_TEMP/reply.md"
+
+      - name: Commit the new board
+        env:
+          PILOT: ${{ github.event.issue.user.login }}
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add game/lander.json assets/lander.svg
+          git commit -m "Lander move by $PILOT"
+          for attempt in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
+
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"

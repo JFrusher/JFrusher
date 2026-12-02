@@ -1,0 +1,16 @@
+{
+  "game": 1,
+  "ship": {
+    "x": 17,
+    "y": 90,
+    "vx": 1,
+    "vy": 0,
+    "fuel": 100,
+    "moves": 0,
+    "crew": []
+  },
+  "landed": 0,
+  "crashed": 0,
+  "log": [],
+  "last": null
+}
