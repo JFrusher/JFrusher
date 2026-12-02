@@ -1,6 +1,7 @@
 /**
- * Rewrites the two marker-delimited blocks in README.md from the GitHub REST API.
+ * Rewrites the marker-delimited blocks in README.md.
  *
+ *   <!-- PROJECTS:START -->  the project sections listed in profile.json (no network)
  *   <!-- NOW:START -->       the three repositories pushed to most recently
  *   <!-- ACTIVITY:START -->  the five most recent public events
  *
@@ -23,9 +24,13 @@
  */
 
 import { readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 const USER = 'JFrusher';
 const README = new URL('../README.md', import.meta.url);
+const PROFILE = new URL('../profile.json', import.meta.url);
+const CARD_API = 'https://readme-svg-generator.vercel.app/api/repo';
+const CARD_WIDTH = 425;
 const NOW_COUNT = 3;
 const ACTIVITY_COUNT = 5;
 const SUBJECT_MAX = 70;
@@ -280,20 +285,75 @@ async function buildActivity() {
  * @param {string} body replacement content, without the markers
  * @returns {string}
  */
-function replaceBlock(text, name, body) {
+export function replaceBlock(text, name, body) {
   const markers = new RegExp(`(<!-- ${name}:START -->)[\\s\\S]*?(<!-- ${name}:END -->)`);
   if (!markers.test(text)) {
     throw new Error(`marker block ${name} not found in README.md`);
   }
-  return text.replace(markers, `$1\n${body}\n$2`);
+  // A callback, so `$` in the body is inserted literally rather than read as a capture.
+  return text.replace(markers, (_, start, end) => `${start}\n${body}\n${end}`);
+}
+
+/** A theme-aware repo card from readme-svg-generator, linked to the repo. @param {string} repo */
+function card(repo) {
+  const src = (theme) => `${CARD_API}?repo=${USER}/${repo}&theme=${theme}&width=${CARD_WIDTH}`;
+  return [
+    `<a href="https://github.com/${USER}/${repo}"><picture>`,
+    `  <source media="(prefers-color-scheme: dark)" srcset="${src('dark')}" />`,
+    `  <img src="${src('system')}" alt="${repo}" width="${CARD_WIDTH}" />`,
+    '</picture></a>'
+  ].join('\n');
+}
+
+/** @param {{ title: string, intro?: string, layout: string, repos: Array<{ repo: string, blurb?: string }> }} section */
+function renderSection({ title, intro, layout, repos }) {
+  if (!title || !Array.isArray(repos) || repos.length === 0) {
+    throw new Error(`profile.json: section "${title}" needs a title and a non-empty repos array`);
+  }
+  for (const { repo } of repos) {
+    if (!/^[\w.-]+$/.test(repo ?? '')) throw new Error(`profile.json: bad repo name "${repo}" in "${title}"`);
+  }
+  const link = (repo) => `[${repo}](https://github.com/${USER}/${repo})`;
+
+  if (layout === 'cards') {
+    const blurbs = repos.filter((r) => r.blurb).map((r) => `- **${link(r.repo)}** — ${r.blurb}`);
+    return [
+      `### ${title}`,
+      ...(intro ? [intro] : []),
+      `<div align="center">\n\n${repos.map((r) => card(r.repo)).join('\n')}\n\n</div>`,
+      ...(blurbs.length ? [blurbs.join('\n')] : [])
+    ].join('\n\n');
+  }
+  if (layout === 'table') {
+    const rows = repos.map((r) => `| ${link(r.repo)} | ${(r.blurb ?? '').replace(/\|/g, '\\|')} |`);
+    return [
+      `<details>\n<summary><b>${title}</b>${intro ? ` — ${intro}` : ''}</summary>`,
+      ['| Repository | |', '| --- | --- |', ...rows].join('\n'),
+      '</details>'
+    ].join('\n\n');
+  }
+  throw new Error(`profile.json: unknown layout "${layout}" in "${title}" (use "cards" or "table")`);
+}
+
+/** @param {{ sections: object[] }} profile */
+export function renderProjects(profile) {
+  if (!Array.isArray(profile?.sections) || profile.sections.length === 0) {
+    throw new Error('profile.json: "sections" must be a non-empty array');
+  }
+  return profile.sections.map(renderSection).join('\n\n');
 }
 
 async function main() {
-  // Everything is fetched before anything is written: a failure here leaves the file alone.
+  // profile.json is checked first and everything is fetched before anything is written:
+  // a failure anywhere leaves the file alone.
+  const projects = renderProjects(JSON.parse(readFileSync(PROFILE, 'utf8')));
   const [now, activity] = await Promise.all([buildNow(), buildActivity()]);
 
   const before = readFileSync(README, 'utf8');
-  const after = replaceBlock(replaceBlock(before, 'NOW', now), 'ACTIVITY', activity);
+  const after = [['PROJECTS', projects], ['NOW', now], ['ACTIVITY', activity]].reduce(
+    (text, [name, body]) => replaceBlock(text, name, body),
+    before
+  );
 
   if (after === before) {
     console.log('README.md unchanged.');
@@ -304,10 +364,13 @@ async function main() {
   console.log('README.md updated.');
 }
 
-main().catch((error) => {
-  console.error(`update-readme: ${error.message}`);
-  // Set the code and let Node unwind rather than calling process.exit(): tearing the
-  // process down with requests still in flight trips a libuv assertion on Windows, which
-  // turns a clean "the API said no" into a crash with a misleading exit code.
-  process.exitCode = 1;
-});
+// Imported by the test, run by the workflow.
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(`update-readme: ${error.message}`);
+    // Set the code and let Node unwind rather than calling process.exit(): tearing the
+    // process down with requests still in flight trips a libuv assertion on Windows, which
+    // turns a clean "the API said no" into a crash with a misleading exit code.
+    process.exitCode = 1;
+  });
+}

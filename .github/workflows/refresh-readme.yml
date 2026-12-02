@@ -6,6 +6,10 @@ on:
     # queued there are routinely delayed by tens of minutes.
     - cron: '17 5 * * *'
   workflow_dispatch:
+  # Editing profile.json re-renders the project sections straight away.
+  push:
+    branches: [main]
+    paths: [profile.json]
 
 permissions:
   contents: write
@@ -41,5 +45,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md
-          git commit -m 'Refresh the Now and Recent activity blocks'
-          git push
+          git commit -m 'Refresh the README blocks'
+          # The lander and metrics workflows push here too; rebase over them rather than fail.
+          for attempt in 1 2 3; do git push && exit 0; git pull --rebase; done
+          exit 1
