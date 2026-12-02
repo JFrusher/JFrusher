@@ -285,12 +285,13 @@ async function buildActivity() {
  * @param {string} body replacement content, without the markers
  * @returns {string}
  */
-function replaceBlock(text, name, body) {
+export function replaceBlock(text, name, body) {
   const markers = new RegExp(`(<!-- ${name}:START -->)[\\s\\S]*?(<!-- ${name}:END -->)`);
   if (!markers.test(text)) {
     throw new Error(`marker block ${name} not found in README.md`);
   }
-  return text.replace(markers, `$1\n${body}\n$2`);
+  // A callback, so `$` in the body is inserted literally rather than read as a capture.
+  return text.replace(markers, (_, start, end) => `${start}\n${body}\n${end}`);
 }
 
 /** A theme-aware repo card from readme-svg-generator, linked to the repo. @param {string} repo */
@@ -324,7 +325,7 @@ function renderSection({ title, intro, layout, repos }) {
     ].join('\n\n');
   }
   if (layout === 'table') {
-    const rows = repos.map((r) => `| ${link(r.repo)} | ${r.blurb ?? ''} |`);
+    const rows = repos.map((r) => `| ${link(r.repo)} | ${(r.blurb ?? '').replace(/\|/g, '\\|')} |`);
     return [
       `<details>\n<summary><b>${title}</b>${intro ? ` — ${intro}` : ''}</summary>`,
       ['| Repository | |', '| --- | --- |', ...rows].join('\n'),

@@ -2,8 +2,8 @@
  * Community Lunar Lander. Each issue titled `lander: up|left|right|coast` is one step of a
  * tiny physics sim. State lives in game/lander.json; the board is redrawn to assets/lander.svg.
  *
- * Run by .github/workflows/lander.yml on issue open. Prints the reply for the issue to stdout.
- * An unrecognised title prints help and writes nothing.
+ * Run by .github/workflows/lander.yml, which passes in the open issues and posts the replies
+ * this writes. An unrecognised move gets a help reply and changes nothing.
  *
  * Units are arbitrary: x in 0..100 across, y is altitude, one move is one time step.
  */
@@ -87,9 +87,9 @@ export function play(state, move, pilot) {
 export function render(state) {
   const { ship } = state;
   const px = (x) => 40 + x * 5.4;
-  const py = (y) => 280 - y * 1.5; // y 100 sits at 130, under the readout
+  const py = (y) => 280 - y; // the 150 ceiling sits at 130, under the readout
   const sx = px(Math.min(100, Math.max(0, ship.x)));
-  const sy = py(Math.min(100, Math.max(0, ship.y)));
+  const sy = py(Math.min(150, Math.max(0, ship.y)));
   const ground = py(0);
   const last = state.last
     ? `Game ${state.last.game}: ${state.last.outcome} after ${state.last.moves} moves, ${state.last.crew} pilot${state.last.crew === 1 ? '' : 's'}`
@@ -135,22 +135,45 @@ function reply(move, before, after) {
   return `${verdict} Game ${after.last.game} ended after ${moves} moves by ${crew} pilot${crew === 1 ? '' : 's'} (x ${x}, VX ${vx}, VY ${vy}). A new game has started.\n\n${board}`;
 }
 
-function main() {
-  const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
-  const pilot = event.issue?.user?.login;
-  if (!/^[A-Za-z0-9-]+(\[bot\])?$/.test(pilot ?? '')) throw new Error(`unexpected issue author: ${pilot}`);
+const HELP = 'I did not recognise that move. Open an issue titled `lander: up`, `lander: left`, `lander: right` or `lander: coast`.';
 
-  const move = parseMove(event.issue?.title);
-  if (!move) {
-    process.stdout.write('I did not recognise that move. Open an issue titled `lander: up`, `lander: left`, `lander: right` or `lander: coast`.\n');
-    return;
+/**
+ * Plays every open `lander:` issue, oldest first, against one board. Each run sweeps them all,
+ * so a move whose own run was dropped from the queue is still played by the next one.
+ *
+ * @param {ReturnType<typeof newState>} state
+ * @param {Array<{ number: number, title: string, user: { login: string }, pull_request?: object }>} issues oldest first
+ */
+export function playAll(state, issues) {
+  const replies = [];
+  for (const issue of issues) {
+    if (issue.pull_request || !/^\s*lander:/i.test(issue.title ?? '')) continue;
+    // Issues arrive oldest first, so numbers rise: anything at or below this was played already.
+    if (issue.number <= (state.lastIssue ?? 0)) continue;
+    const pilot = issue.user?.login;
+    if (!/^[A-Za-z0-9-]+(\[bot\])?$/.test(pilot ?? '')) throw new Error(`unexpected issue author: ${pilot}`);
+    const move = parseMove(issue.title);
+    if (!move) {
+      state = { ...state, lastIssue: issue.number };
+      replies.push({ number: issue.number, body: HELP });
+      continue;
+    }
+    const before = state;
+    state = { ...play(state, move, pilot), lastIssue: issue.number };
+    replies.push({ number: issue.number, body: reply(move, before, state) });
   }
+  return { state, replies };
+}
 
+/** argv: the open issues as JSON (oldest first), and where to write the replies. */
+function main(issuesPath, repliesPath) {
   const before = JSON.parse(readFileSync(STATE, 'utf8'));
-  const after = play(before, move, pilot);
-  writeFileSync(STATE, `${JSON.stringify(after, null, 2)}\n`);
-  writeFileSync(SVG, render(after));
-  process.stdout.write(`${reply(move, before, after)}\n`);
+  const { state, replies } = playAll(before, JSON.parse(readFileSync(issuesPath, 'utf8')));
+  if (state !== before) {
+    writeFileSync(STATE, `${JSON.stringify(state, null, 2)}\n`);
+    writeFileSync(SVG, render(state));
+  }
+  writeFileSync(repliesPath, JSON.stringify(replies));
 }
 
 // Imported by the test, run by the workflow. `--reset` writes a fresh game.
@@ -160,6 +183,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     writeFileSync(STATE, `${JSON.stringify(state, null, 2)}\n`);
     writeFileSync(SVG, render(state));
   } else {
-    main();
+    main(process.argv[2], process.argv[3]);
   }
 }
