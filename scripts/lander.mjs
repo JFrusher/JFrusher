@@ -10,6 +10,7 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { sheet, text, line, dimension } from './blueprint.mjs';
 
 const STATE = new URL('../game/lander.json', import.meta.url);
 const SVG = new URL('../assets/lander.svg', import.meta.url);
@@ -82,56 +83,45 @@ export function play(state, move, pilot) {
   };
 }
 
-const esc = (text) => String(text).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-
 /** @param {ReturnType<typeof newState>} state */
 export function render(state) {
   const { ship } = state;
-  const px = (x) => 40 + x * 5.2;
-  const py = (y) => 290 - y * 1.6; // y 100 sits at 130, under the HUD
+  const px = (x) => 40 + x * 5.4;
+  const py = (y) => 280 - y * 1.5; // y 100 sits at 130, under the readout
   const sx = px(Math.min(100, Math.max(0, ship.x)));
   const sy = py(Math.min(100, Math.max(0, ship.y)));
-  const fuelWidth = (ship.fuel / 100) * 120;
+  const ground = py(0);
   const last = state.last
-    ? `GAME ${state.last.game}: ${state.last.outcome.toUpperCase()} after ${state.last.moves} moves, ${state.last.crew} pilot${state.last.crew === 1 ? '' : 's'}`
-    : 'NO GAMES FINISHED YET';
-  const log = state.log
-    .map((entry, i) => `<text x="580" y="${78 + i * 16}" text-anchor="end" opacity="${1 - i * 0.13}">${esc(entry.pilot)} · ${esc(entry.move)}</text>`)
-    .join('\n    ');
+    ? `Game ${state.last.game}: ${state.last.outcome} after ${state.last.moves} moves, ${state.last.crew} pilot${state.last.crew === 1 ? '' : 's'}`
+    : 'No games finished yet';
+  const hatch = [];
+  for (let x = 44; x <= 580; x += 9) hatch.push(line(x, ground + 1, x - 7, ground + 9, { width: 0.6 }));
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340" role="img" aria-label="Lunar lander, game ${state.game}: altitude ${ship.y}, fuel ${ship.fuel}">
-  <defs>
-    <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1e4d8f" stroke-width="0.6"/></pattern>
-    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7fd4ff"/></marker>
-  </defs>
-  <rect width="620" height="340" rx="10" fill="#0a2a5e"/>
-  <rect x="10" y="10" width="600" height="320" fill="url(#g)"/>
-  <rect x="10" y="10" width="600" height="320" fill="none" stroke="#e8f1ff" stroke-width="1.5"/>
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e8f1ff">
-    <text x="24" y="34" font-size="14" font-weight="700">LUNAR LANDER · GAME ${state.game} · MOVE ${ship.moves}</text>
-    <text x="24" y="54">ALT ${ship.y}   VX ${ship.vx}   VY ${ship.vy}</text>
-    <text x="24" y="74">FUEL</text>
-    <rect x="62" y="64" width="120" height="12" fill="none" stroke="#7fd4ff"/>
-    <rect x="62" y="64" width="${fuelWidth}" height="12" fill="#7fd4ff"/>
-    <text x="24" y="94" fill="#9cc6f0">LANDED ${state.landed} · CRASHED ${state.crashed}</text>
-    <text x="24" y="114" fill="#9cc6f0">${esc(last)}</text>
-    <text x="580" y="58" text-anchor="end" fill="#9cc6f0">RECENT PILOTS</text>
-    ${log}
-  </g>
-  <line x1="40" y1="${py(0)}" x2="560" y2="${py(0)}" stroke="#e8f1ff" stroke-width="2"/>
-  <rect x="${px(PAD[0])}" y="${py(0) - 3}" width="${px(PAD[1]) - px(PAD[0])}" height="6" fill="#7fd4ff"/>
-  <g stroke="#7fd4ff" stroke-width="1" font-family="ui-monospace,monospace" font-size="10" fill="#7fd4ff">
-    <line x1="${px(PAD[0])}" y1="${py(0) + 18}" x2="${px(PAD[1])}" y2="${py(0) + 18}" marker-start="url(#a)" marker-end="url(#a)"/>
-    <text x="${(px(PAD[0]) + px(PAD[1])) / 2}" y="${py(0) + 32}" text-anchor="middle" stroke="none">PAD ${PAD[0]}–${PAD[1]}</text>
-  </g>
-  <line x1="${sx}" y1="${sy}" x2="${sx + ship.vx * 10}" y2="${sy - ship.vy * 5}" stroke="#7fd4ff" stroke-dasharray="3 2" marker-end="url(#a)"/>
-  <g transform="translate(${sx} ${sy})" fill="none" stroke="#e8f1ff" stroke-width="1.6">
-    <path d="M-7 -4 L0 -16 L7 -4 Z" fill="#0a2a5e"/>
-    <path d="M-7 -4 L-10 0 M7 -4 L10 0"/>
-    <circle cx="0" cy="-10" r="1.8" fill="#7fd4ff" stroke="none"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
-  </g>
-</svg>
-`;
+  const body = [
+    text(40, 42, 'DESCENT', { size: 14, extra: 'letter-spacing="3"' }),
+    text(580, 42, `Sheet 4 of 4  ·  game ${state.game}, move ${ship.moves}`, { size: 11, anchor: 'end' }),
+    text(40, 68, `ALT ${ship.y}   VX ${ship.vx}   VY ${ship.vy}`, { size: 13 }),
+    text(40, 88, 'FUEL', { size: 13 }),
+    `<rect x="84" y="78" width="100" height="11" fill="none" stroke-width="0.9"/>`,
+    `<rect x="84" y="78" width="${ship.fuel}" height="11" stroke="none" fill-opacity="0.75"/>`,
+    text(40, 110, `Landed ${state.landed}, crashed ${state.crashed}. ${last}.`, { size: 11, opacity: 0.8 }),
+    text(580, 68, 'recent pilots', { cls: 'h', size: 15, anchor: 'end' }),
+    ...state.log.map((entry, i) => text(580, 88 + i * 16, `${entry.pilot}: ${entry.move}`, { size: 11, anchor: 'end', opacity: 0.9 - i * 0.1 })),
+
+    line(40, ground, 580, ground, { width: 1.4 }),
+    hatch.join(''),
+    line(px(PAD[0]), ground - 1.5, px(PAD[1]), ground - 1.5, { width: 3 }),
+    dimension(px(PAD[0]), ground, px(PAD[1]), ground, 26, `pad ${PAD[0]} – ${PAD[1]}`),
+
+    line(sx, sy - 8, sx + ship.vx * 10, sy - 8 - ship.vy * 6, { width: 0.8, extra: 'stroke-dasharray="4 3" marker-end="url(#arrow)"' }),
+    text(sx + ship.vx * 10 + 6, sy - 8 - ship.vy * 6, 'v', { cls: 'h', size: 16 }),
+    `<g transform="translate(${sx} ${sy})" fill="none" stroke-width="1.3">`,
+    '<path d="M-8 -6 L-5 -16 L5 -16 L8 -6 Z"/><path d="M-5 -16 Q0 -24 5 -16"/>',
+    '<path d="M-7 -6 L-11 0 M7 -6 L11 0 M-13 0 H-9 M9 0 H13"/>',
+    '</g>',
+    text(sx + 16, sy - 20, 'Fig. 4', { cls: 'h', size: 15 })
+  ];
+  return sheet(620, 340, body.join('\n'), `Lunar lander, game ${state.game}: altitude ${ship.y}, horizontal speed ${ship.vx}, vertical speed ${ship.vy}, fuel ${ship.fuel}.`);
 }
 
 /** @param {keyof MOVES} move @param {ReturnType<typeof newState>} before @param {ReturnType<typeof newState>} after */
