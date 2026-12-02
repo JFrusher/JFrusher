@@ -99,7 +99,7 @@ export function render(state) {
 
   const body = [
     text(40, 42, 'DESCENT', { size: 14, extra: 'letter-spacing="3"' }),
-    text(580, 42, `Sheet 4 of 4  ·  game ${state.game}, move ${ship.moves}`, { size: 11, anchor: 'end' }),
+    text(580, 42, `game ${state.game}, move ${ship.moves}`, { size: 11, anchor: 'end' }),
     text(40, 68, `ALT ${ship.y}   VX ${ship.vx}   VY ${ship.vy}`, { size: 13 }),
     text(40, 88, 'FUEL', { size: 13 }),
     `<rect x="84" y="78" width="100" height="11" fill="none" stroke-width="0.9"/>`,
@@ -118,8 +118,7 @@ export function render(state) {
     `<g transform="translate(${sx} ${sy})" fill="none" stroke-width="1.3">`,
     '<path d="M-8 -6 L-5 -16 L5 -16 L8 -6 Z"/><path d="M-5 -16 Q0 -24 5 -16"/>',
     '<path d="M-7 -6 L-11 0 M7 -6 L11 0 M-13 0 H-9 M9 0 H13"/>',
-    '</g>',
-    text(sx + 16, sy - 20, 'Fig. 4', { cls: 'h', size: 15 })
+    '</g>'
   ];
   return sheet(620, 340, body.join('\n'), `Lunar lander, game ${state.game}: altitude ${ship.y}, horizontal speed ${ship.vx}, vertical speed ${ship.vy}, fuel ${ship.fuel}.`);
 }

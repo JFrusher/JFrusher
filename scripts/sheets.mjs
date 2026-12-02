@@ -1,5 +1,5 @@
 /**
- * Draws the static sheets in assets/: header (Fig. 1), specs, timeline and footer.
+ * Draws the static sheets in assets/: header, specs, timeline and footer.
  * The facts live here; edit them and run `node scripts/sheets.mjs`.
  */
 
@@ -30,7 +30,6 @@ function header() {
   const body = [
     text(40, 40, 'Est. 2023', { size: 11 }),
     text(W / 2, 40, 'J. FRUSHER', { size: 11, anchor: 'middle', extra: 'letter-spacing="3"' }),
-    text(W - 40, 40, 'Sheet 1 of 4', { size: 11, anchor: 'end' }),
 
     text(40, 122, 'Jacob Frusher', { cls: 'h', size: 50 }),
     text(42, 160, 'MEng Mechanical with Biomedical Engineering', { size: 14 }),
@@ -51,10 +50,9 @@ function header() {
     '<path d="M722 92Q705 110 690 126" fill="none" stroke-width="0.8"/>',
     text(724, 90, '12', { cls: 'h', size: 18 }),
 
-    text(450, 296, 'Fig. 1.', { cls: 'h', size: 24 }),
     text(W - 40, 294, 'size 5 ball, as seen by a loosehead (rarely)', { size: 11, anchor: 'end' })
   ];
-  out('header.svg', sheet(W, 320, body.join('\n'), 'Jacob Frusher. MEng Mechanical with Biomedical Engineering, University of Southampton, 2023 to 2028. Process engineer by day; simulations, signal chains and small tools by night. Drawn as a blueprint with a dimensioned rugby ball, Fig. 1.'));
+  out('header.svg', sheet(W, 320, body.join('\n'), 'Jacob Frusher. MEng Mechanical with Biomedical Engineering, University of Southampton, 2023 to 2028. Process engineer by day; simulations, signal chains and small tools by night. Drawn as a blueprint with a dimensioned rugby ball.'));
 }
 
 function specs() {
@@ -75,7 +73,6 @@ function specs() {
   const split = 210;
   const body = [
     text(x0, 42, 'SPECIFICATIONS', { size: 14, extra: 'letter-spacing="3"' }),
-    text(x1, 42, 'Sheet 2 of 4', { size: 11, anchor: 'end' }),
     `<rect x="${x0}" y="${top}" width="${x1 - x0}" height="${rows.length * h}" fill="none" stroke-width="1.2"/>`,
     line(split, top, split, top + rows.length * h, { width: 0.7 }),
     ...rows.map(([k, v], i) => {
@@ -106,7 +103,7 @@ function timeline() {
   const step = (W - 240) / (events.length - 1);
   const body = [
     text(40, 42, 'CHRONOLOGY', { size: 14, extra: 'letter-spacing="3"' }),
-    text(W - 40, 42, 'Sheet 3 of 4  ·  not to scale', { size: 11, anchor: 'end' }),
+    text(W - 40, 42, 'not to scale', { size: 11, anchor: 'end' }),
     line(x0 - 30, ax, W - x0 + 30, ax, { width: 1.4 }),
     ...events.map(([when, what, note], i) => {
       const x = x0 + i * step;
@@ -138,13 +135,11 @@ function footer() {
     text(40, 102, '3. Drawn by script, checked by hand.', { size: 12 }),
     `<rect x="${bx}" y="${by}" width="${bw}" height="90" fill="none" stroke-width="1.2"/>`,
     line(bx, by + 40, bx + bw, by + 40, { width: 0.6 }),
-    line(bx + bw / 3, by + 40, bx + bw / 3, by + 90, { width: 0.6 }),
-    line(bx + (2 * bw) / 3, by + 40, bx + (2 * bw) / 3, by + 90, { width: 0.6 }),
+    line(bx + bw / 2, by + 40, bx + bw / 2, by + 90, { width: 0.6 }),
     cell(bx, by, 'TITLE', ''),
     text(bx + 8, by + 32, 'Profile of J. Frusher', { cls: 'h', size: 20 }),
     cell(bx, by + 44, 'DRAWN', 'J. FRUSHER'),
-    cell(bx + bw / 3, by + 44, 'SCALE', 'NTS'),
-    cell(bx + (2 * bw) / 3, by + 44, 'SHEETS', '4')
+    cell(bx + bw / 2, by + 44, 'SCALE', 'NTS')
   ];
   out('footer.svg', sheet(W, 142, body.join('\n'), 'Title block: Profile of J. Frusher. Notes: all dimensions in mm, do not scale this drawing, drawn by script, checked by hand.'));
 }
