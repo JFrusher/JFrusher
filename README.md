@@ -105,8 +105,8 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [TAS](https://github.com/JFrusher/TAS) | 2 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 1 Dec 2026 | Merge pull request #121 from JFrusher/claude/vibrant-volta-48nfcc-help... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 3 Dec 2026 | Merge pull request #139 from JFrusher/feature/ai-assistant-spec |
+| [TAS](https://github.com/JFrusher/TAS) | 3 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 | [PortSkylines](https://github.com/JFrusher/PortSkylines) | 26 Nov 2026 | Merge pull request #46 from JFrusher/claude/m12-progression-t0gxno |
 <!-- NOW:END -->
 
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **1 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - report: tissue-flow Methods with the rate-limited void sink and the...
-- **30 Nov 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Grid-refinement prep: host bed regresses under the closed footprint;...
-- **1 Dec 2026** - opened [TAS#3](https://github.com/JFrusher/TAS/pull/3) - LaTeX thesis skeleton (report/)
-- **1 Dec 2026** - opened [TAS#2](https://github.com/JFrusher/TAS/pull/2) - Phase 2: vascular network and mechano-perfusion coupling (WIP)
-- **1 Dec 2026** - merged [TAS#1](https://github.com/JFrusher/TAS/pull/1) - Phase 1: foundation, avascular PDE/ABM baseline, Gate 1 verified
+- **3 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Verification table: drop the full-simulation plateau row
+- **2 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Measure tension fraction f\_l on the run grid at the plateau radius
+- **3 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: memory, what-if ripple, day mode, outward actions, seating...
+- **3 Dec 2026** - opened [Knotwork#140](https://github.com/JFrusher/Knotwork/pull/140) - Charis: skills and checked plans, the whole wedding in view, memory,...
+- **3 Dec 2026** - merged [Knotwork#139](https://github.com/JFrusher/Knotwork/pull/139) - Charis: an AI assistant that answers about the whole wedding and...
 <!-- ACTIVITY:END -->
 
 </details>
