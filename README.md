@@ -105,7 +105,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 5 Dec 2026 | Charis: router sees the opening, scroll test, undo-aware notes, last... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 5 Dec 2026 | UK or US words for each wedding (#153) |
 | [TAS](https://github.com/JFrusher/TAS) | 5 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 | [PortSkylines](https://github.com/JFrusher/PortSkylines) | 26 Nov 2026 | Merge pull request #46 from JFrusher/claude/m12-progression-t0gxno |
 <!-- NOW:END -->
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **5 Dec 2026** - opened [Knotwork#152](https://github.com/JFrusher/Knotwork/pull/152) - Charis: daily count in Postgres, stops before Groq does
-- **5 Dec 2026** - opened [Knotwork#151](https://github.com/JFrusher/Knotwork/pull/151) - Printed packs say where they came from; roadmap catches up; Sponsors...
-- **5 Dec 2026** - merged [Knotwork#150](https://github.com/JFrusher/Knotwork/pull/150) - Charis: router sees the opening, scroll test, undo-aware notes, last...
-- **4 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #145 from JFrusher/claude/to-send-tray
-- **3 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Ablation draft v2 after the baseline; draft onset-vs-k\_reg runs 81-86
+- **4 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Wrap five-seed evidence figures after three columns
+- **4 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - To send: a press mid-send or a lost answer never reads as sent, and...
+- **5 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: a daily count in Postgres, and she stops before Groq does...
+- **3 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Evidence for the 408 h reference time (D14); label sweep runs;...
+- **3 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: count dietary needs among guests who said yes, too
 <!-- ACTIVITY:END -->
 
 </details>
