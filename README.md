@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 5 Dec 2026 | UK or US words for each wedding (#153) |
-| [TAS](https://github.com/JFrusher/TAS) | 5 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
-| [PortSkylines](https://github.com/JFrusher/PortSkylines) | 26 Nov 2026 | Merge pull request #46 from JFrusher/claude/m12-progression-t0gxno |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 7 Dec 2026 | After the wedding: thank-you list, and the plan passed on as a... |
+| [Manna](https://github.com/JFrusher/Manna) | 7 Dec 2026 | halfway through milestone 1 |
+| [PortSkylines](https://github.com/JFrusher/PortSkylines) | 7 Dec 2026 | README: bring numbers, features, controls and roadmap up to date with... |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **4 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Wrap five-seed evidence figures after three columns
-- **4 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - To send: a press mid-send or a lost answer never reads as sent, and...
-- **5 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: a daily count in Postgres, and she stops before Groq does...
-- **3 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Evidence for the 408 h reference time (D14); label sweep runs;...
-- **3 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: count dietary needs among guests who said yes, too
+- **7 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Route test: the key is now an object
+- **7 Dec 2026** - opened [Knotwork#163](https://github.com/JFrusher/Knotwork/pull/163) - The day, live: helpers tick their jobs and photos, and everyone sees...
+- **7 Dec 2026** - merged [Knotwork#162](https://github.com/JFrusher/Knotwork/pull/162) - After the wedding: thank-you list, and the plan as a template
+- **7 Dec 2026** - pushed to [PortSkylines](https://github.com/JFrusher/PortSkylines) - Merge remote-tracking branch 'origin/main' into...
+- **7 Dec 2026** - merged [Knotwork#161](https://github.com/JFrusher/Knotwork/pull/161) - Phones: Timeline, Seating and Ceremony as lists
 <!-- ACTIVITY:END -->
 
 </details>
