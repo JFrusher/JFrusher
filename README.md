@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 7 Dec 2026 | After the wedding: thank-you list, and the plan passed on as a... |
-| [Manna](https://github.com/JFrusher/Manna) | 7 Dec 2026 | halfway through milestone 1 |
-| [PortSkylines](https://github.com/JFrusher/PortSkylines) | 7 Dec 2026 | README: bring numbers, features, controls and roadmap up to date with... |
+| [Manna](https://github.com/JFrusher/Manna) | 8 Dec 2026 | Merge pull request #2 from JFrusher/claude/sharp-mccarthy-6bg6l9 |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 8 Dec 2026 | Guides lead into planning; OSA badge in the README and footer (#197) |
+| [TAS](https://github.com/JFrusher/TAS) | 8 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **7 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Route test: the key is now an object
-- **7 Dec 2026** - opened [Knotwork#163](https://github.com/JFrusher/Knotwork/pull/163) - The day, live: helpers tick their jobs and photos, and everyone sees...
-- **7 Dec 2026** - merged [Knotwork#162](https://github.com/JFrusher/Knotwork/pull/162) - After the wedding: thank-you list, and the plan as a template
-- **7 Dec 2026** - pushed to [PortSkylines](https://github.com/JFrusher/PortSkylines) - Merge remote-tracking branch 'origin/main' into...
-- **7 Dec 2026** - merged [Knotwork#161](https://github.com/JFrusher/Knotwork/pull/161) - Phones: Timeline, Seating and Ceremony as lists
+- **8 Dec 2026** - merged [Knotwork#197](https://github.com/JFrusher/Knotwork/pull/197) - Guides lead into planning; OSA badge in the README and footer
+- **8 Dec 2026** - merged [Knotwork#196](https://github.com/JFrusher/Knotwork/pull/196) - Buttons say what they show: label-in-name for timeline blocks, tables...
+- **8 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bump jsdom from 30.1.1 to 31.0.1 (#195)
+- **8 Dec 2026** - pushed to [Manna](https://github.com/JFrusher/Manna) - Phase 1: refuse weak sync keys, generate strong ones
+- **8 Dec 2026** - closed [Knotwork#184](https://github.com/JFrusher/Knotwork/pull/184) - Test that a shared budget changes only after it is kept
 <!-- ACTIVITY:END -->
 
 </details>
