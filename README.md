@@ -105,8 +105,8 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 9 Dec 2026 | Guides lead into planning; OSA badge in the README and footer (#197) |
 | [Manna](https://github.com/JFrusher/Manna) | 8 Dec 2026 | Merge pull request #2 from JFrusher/claude/sharp-mccarthy-6bg6l9 |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 8 Dec 2026 | Guides lead into planning; OSA badge in the README and footer (#197) |
 | [TAS](https://github.com/JFrusher/TAS) | 8 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 <!-- NOW:END -->
 
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **8 Dec 2026** - merged [Knotwork#197](https://github.com/JFrusher/Knotwork/pull/197) - Guides lead into planning; OSA badge in the README and footer
-- **8 Dec 2026** - merged [Knotwork#196](https://github.com/JFrusher/Knotwork/pull/196) - Buttons say what they show: label-in-name for timeline blocks, tables...
-- **8 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bump jsdom from 30.1.1 to 31.0.1 (#195)
-- **8 Dec 2026** - pushed to [Manna](https://github.com/JFrusher/Manna) - Phase 1: refuse weak sync keys, generate strong ones
-- **8 Dec 2026** - closed [Knotwork#184](https://github.com/JFrusher/Knotwork/pull/184) - Test that a shared budget changes only after it is kept
+- **8 Dec 2026** - pushed to [Manna](https://github.com/JFrusher/Manna) - README assets: create the output dir, refresh stats.json, document...
+- **8 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Claude's tokens get the connected\_app role: read client\_id from the...
+- **9 Dec 2026** - opened [Knotwork#198](https://github.com/JFrusher/Knotwork/pull/198) - Design the Charis auto-seater
+- **8 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Windows queue: E5, E5b, E6/E7, E9, E8a (runs 90-144)
+- **7 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Thesis: the plateau without co-option (runs 57-59, 63-65, 69-71)
 <!-- ACTIVITY:END -->
 
 </details>
