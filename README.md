@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 9 Dec 2026 | Guides lead into planning; OSA badge in the README and footer (#197) |
+| [TAS](https://github.com/JFrusher/TAS) | 10 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 10 Dec 2026 | Planners: stop client weddings taking device work, clearer invite... |
 | [Manna](https://github.com/JFrusher/Manna) | 8 Dec 2026 | Merge pull request #2 from JFrusher/claude/sharp-mccarthy-6bg6l9 |
-| [TAS](https://github.com/JFrusher/TAS) | 8 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **8 Dec 2026** - pushed to [Manna](https://github.com/JFrusher/Manna) - README assets: create the output dir, refresh stats.json, document...
-- **8 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Claude's tokens get the connected\_app role: read client\_id from the...
-- **9 Dec 2026** - opened [Knotwork#198](https://github.com/JFrusher/Knotwork/pull/198) - Design the Charis auto-seater
-- **8 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Windows queue: E5, E5b, E6/E7, E9, E8a (runs 90-144)
-- **7 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Thesis: the plateau without co-option (runs 57-59, 63-65, 69-71)
+- **10 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge remote-tracking branch 'origin/main' into...
+- **9 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Only nudge about guests who know nobody at their table when Charis...
+- **10 Dec 2026** - merged [Knotwork#227](https://github.com/JFrusher/Knotwork/pull/227) - Planners: stop client weddings taking device work, clearer invite...
+- **10 Dec 2026** - merged [Knotwork#226](https://github.com/JFrusher/Knotwork/pull/226) - Fix example mark coming back on a real wedding
+- **10 Dec 2026** - merged [Knotwork#225](https://github.com/JFrusher/Knotwork/pull/225) - Guest room: no guessed chairs for links published before the chair...
 <!-- ACTIVITY:END -->
 
 </details>
