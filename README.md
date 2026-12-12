@@ -105,7 +105,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [TAS](https://github.com/JFrusher/TAS) | 10 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
+| [TAS](https://github.com/JFrusher/TAS) | 12 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
 | [Knotwork](https://github.com/JFrusher/Knotwork) | 10 Dec 2026 | Planners: stop client weddings taking device work, clearer invite... |
 | [Manna](https://github.com/JFrusher/Manna) | 8 Dec 2026 | Merge pull request #2 from JFrusher/claude/sharp-mccarthy-6bg6l9 |
 <!-- NOW:END -->
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **10 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Match seating wishes to zones and tables named after guests (#206)
+- **10 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Planners: stop client weddings taking device work, clearer invite...
+- **10 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Record E4 runs 151-156 (dt\_bio 0.25 and 1.0 h), cloud
 - **9 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #200 from JFrusher/claude/great-wright-srosun
 - **10 Dec 2026** - merged [Knotwork#227](https://github.com/JFrusher/Knotwork/pull/227) - Planners: stop client weddings taking device work, clearer invite...
 - **10 Dec 2026** - merged [Knotwork#226](https://github.com/JFrusher/Knotwork/pull/226) - Fix example mark coming back on a real wedding
-- **10 Dec 2026** - merged [Knotwork#225](https://github.com/JFrusher/Knotwork/pull/225) - Guest room: no guessed chairs for links published before the chair...
 <!-- ACTIVITY:END -->
 
 </details>
