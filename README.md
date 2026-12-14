@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [TAS](https://github.com/JFrusher/TAS) | 13 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 10 Dec 2026 | Planners: stop client weddings taking device work, clearer invite... |
-| [Manna](https://github.com/JFrusher/Manna) | 8 Dec 2026 | Merge pull request #2 from JFrusher/claude/sharp-mccarthy-6bg6l9 |
+| [TAS](https://github.com/JFrusher/TAS) | 14 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
+| [EMGine](https://github.com/JFrusher/EMGine) | 14 Dec 2026 | Add demo GIF generator and feature GIFs |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 14 Dec 2026 | Add CLAUDE.md and minimal ECC setup for Claude Code (#243) |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **12 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Record k\_reg runs (cloud)
-- **10 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Planners: stop client weddings taking device work, clearer invite...
-- **10 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Record E4 runs 151-156 (dt\_bio 0.25 and 1.0 h), cloud
-- **9 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #200 from JFrusher/claude/great-wright-srosun
-- **10 Dec 2026** - merged [Knotwork#227](https://github.com/JFrusher/Knotwork/pull/227) - Planners: stop client weddings taking device work, clearer invite...
+- **14 Dec 2026** - pushed to [CardFolio](https://github.com/JFrusher/CardFolio) - Magnifier bubble, sender names, filename ordering (#4)
+- **14 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge branch 'main' into claude/project-thread-qioexh
+- **14 Dec 2026** - merged [Knotwork#243](https://github.com/JFrusher/Knotwork/pull/243) - Add CLAUDE.md and minimal ECC setup for Claude Code
+- **13 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Record vascular ablation run (cloud)
+- **14 Dec 2026** - merged [Knotwork#242](https://github.com/JFrusher/Knotwork/pull/242) - Set the canonical on the front page, not the root layout
 <!-- ACTIVITY:END -->
 
 </details>
