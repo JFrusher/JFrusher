@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [TAS](https://github.com/JFrusher/TAS) | 14 Dec 2026 | Merge pull request #1 from JFrusher/claude/gracious-pascal-bj9hvh |
-| [EMGine](https://github.com/JFrusher/EMGine) | 14 Dec 2026 | Add demo GIF generator and feature GIFs |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 14 Dec 2026 | Add CLAUDE.md and minimal ECC setup for Claude Code (#243) |
+| [Ultrathink](https://github.com/JFrusher/Ultrathink) | 15 Dec 2026 | Add requirements.txt |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 15 Dec 2026 | Front page: the countdown glows in the last week and says Today on... |
+| [EMGine](https://github.com/JFrusher/EMGine) | 15 Dec 2026 | Updated GIFs and created banner |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **14 Dec 2026** - pushed to [CardFolio](https://github.com/JFrusher/CardFolio) - Magnifier bubble, sender names, filename ordering (#4)
-- **14 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge branch 'main' into claude/project-thread-qioexh
-- **14 Dec 2026** - merged [Knotwork#243](https://github.com/JFrusher/Knotwork/pull/243) - Add CLAUDE.md and minimal ECC setup for Claude Code
-- **13 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Record vascular ablation run (cloud)
-- **14 Dec 2026** - merged [Knotwork#242](https://github.com/JFrusher/Knotwork/pull/242) - Set the canonical on the front page, not the root layout
+- **14 Dec 2026** - pushed to [EMGine](https://github.com/JFrusher/EMGine) - 3D software-rendered prosthetic hand with socket electrode pads
+- **14 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: refuse an oversized wedding, and tell her notes are data not...
+- **14 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Refresh records browser data
+- **14 Dec 2026** - pushed to [CardFolio](https://github.com/JFrusher/CardFolio) - Add photo list, pairing panel and card table
+- **15 Dec 2026** - merged [Knotwork#249](https://github.com/JFrusher/Knotwork/pull/249) - Front page: the countdown glows in the last week and says Today on...
 <!-- ACTIVITY:END -->
 
 </details>
