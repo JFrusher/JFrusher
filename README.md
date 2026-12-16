@@ -105,20 +105,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Ultrathink](https://github.com/JFrusher/Ultrathink) | 15 Dec 2026 | Add requirements.txt |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 15 Dec 2026 | Front page: the countdown glows in the last week and says Today on... |
-| [EMGine](https://github.com/JFrusher/EMGine) | 15 Dec 2026 | Updated GIFs and created banner |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 16 Dec 2026 | Fix four Charis flaws: long-word freeze, refused questions, stray... |
+| [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
+| [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **14 Dec 2026** - pushed to [EMGine](https://github.com/JFrusher/EMGine) - 3D software-rendered prosthetic hand with socket electrode pads
-- **14 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Charis: refuse an oversized wedding, and tell her notes are data not...
-- **14 Dec 2026** - pushed to [TAS](https://github.com/JFrusher/TAS) - Refresh records browser data
-- **14 Dec 2026** - pushed to [CardFolio](https://github.com/JFrusher/CardFolio) - Add photo list, pairing panel and card table
-- **15 Dec 2026** - merged [Knotwork#249](https://github.com/JFrusher/Knotwork/pull/249) - Front page: the countdown glows in the last week and says Today on...
+- **16 Dec 2026** - merged [Knotwork#255](https://github.com/JFrusher/Knotwork/pull/255) - Fix four Charis flaws: long-word freeze, refused questions, stray...
+- **16 Dec 2026** - merged [Knotwork#254](https://github.com/JFrusher/Knotwork/pull/254) - Snapshots keep only seats, bad images stop the PDF, card index...
+- **16 Dec 2026** - merged [Knotwork#253](https://github.com/JFrusher/Knotwork/pull/253) - Offline edits sync once the account is reachable; a partner's save...
+- **16 Dec 2026** - merged [Knotwork#252](https://github.com/JFrusher/Knotwork/pull/252) - Saves verify sign-in locally and skip the extra members read
+- **16 Dec 2026** - merged [Knotwork#251](https://github.com/JFrusher/Knotwork/pull/251) - Database round trips: leaner saves, switcher, pulls; clearer cloud...
 <!-- ACTIVITY:END -->
 
 </details>
