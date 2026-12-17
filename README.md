@@ -105,7 +105,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 16 Dec 2026 | Fix four Charis flaws: long-word freeze, refused questions, stray... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 17 Dec 2026 | Binder Charis keeps listening after she speaks, so the day can be run... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **16 Dec 2026** - merged [Knotwork#255](https://github.com/JFrusher/Knotwork/pull/255) - Fix four Charis flaws: long-word freeze, refused questions, stray...
-- **16 Dec 2026** - merged [Knotwork#254](https://github.com/JFrusher/Knotwork/pull/254) - Snapshots keep only seats, bad images stop the PDF, card index...
-- **16 Dec 2026** - merged [Knotwork#253](https://github.com/JFrusher/Knotwork/pull/253) - Offline edits sync once the account is reachable; a partner's save...
-- **16 Dec 2026** - merged [Knotwork#252](https://github.com/JFrusher/Knotwork/pull/252) - Saves verify sign-in locally and skip the extra members read
-- **16 Dec 2026** - merged [Knotwork#251](https://github.com/JFrusher/Knotwork/pull/251) - Database round trips: leaner saves, switcher, pulls; clearer cloud...
+- **17 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Stationery: dragging a box around the card no longer re-draws the...
+- **17 Dec 2026** - merged [Knotwork#267](https://github.com/JFrusher/Knotwork/pull/267) - Binder Charis: hands-free, listens again after speaking
+- **17 Dec 2026** - merged [Knotwork#266](https://github.com/JFrusher/Knotwork/pull/266) - Binder Charis: reload message for old pages, private dietary card,...
+- **17 Dec 2026** - merged [Knotwork#265](https://github.com/JFrusher/Knotwork/pull/265) - Binder Charis: ceremony, box, helper and dietary cards
+- **17 Dec 2026** - merged [Knotwork#264](https://github.com/JFrusher/Knotwork/pull/264) - Binder Charis: faster answers, words before cards, no links out
 <!-- ACTIVITY:END -->
 
 </details>
