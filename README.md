@@ -105,7 +105,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 17 Dec 2026 | Binder Charis keeps listening after she speaks, so the day can be run... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 17 Dec 2026 | Binder mic: tap to toggle or hold to talk, and a long press no longer... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -114,11 +114,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **17 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Stationery: dragging a box around the card no longer re-draws the...
-- **17 Dec 2026** - merged [Knotwork#267](https://github.com/JFrusher/Knotwork/pull/267) - Binder Charis: hands-free, listens again after speaking
-- **17 Dec 2026** - merged [Knotwork#266](https://github.com/JFrusher/Knotwork/pull/266) - Binder Charis: reload message for old pages, private dietary card,...
-- **17 Dec 2026** - merged [Knotwork#265](https://github.com/JFrusher/Knotwork/pull/265) - Binder Charis: ceremony, box, helper and dietary cards
-- **17 Dec 2026** - merged [Knotwork#264](https://github.com/JFrusher/Knotwork/pull/264) - Binder Charis: faster answers, words before cards, no links out
+- **17 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #269 from JFrusher/claude/project-thread-lz11wh
+- **16 Dec 2026** - pushed to [RepoLens](https://github.com/JFrusher/RepoLens) - Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh
+- **17 Dec 2026** - merged [Knotwork#270](https://github.com/JFrusher/Knotwork/pull/270) - Binder mic: tap to toggle or hold to talk, and no more icon selection...
+- **17 Dec 2026** - merged [Knotwork#269](https://github.com/JFrusher/Knotwork/pull/269) - Show the Charis mark moving with your voice while the Binder mic is...
+- **17 Dec 2026** - merged [Knotwork#268](https://github.com/JFrusher/Knotwork/pull/268) - Show a real microphone on the Binder mic button
 <!-- ACTIVITY:END -->
 
 </details>
