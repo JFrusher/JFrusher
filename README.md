@@ -12,6 +12,8 @@
 
 ## What I build
 
+<div align="center"><img src="assets/project-map.svg" alt="Project map. MEDICINE &amp; BIOLOGY: Tumour models (PBPK-ABM-thesis, TAS); Clinical sims (CathSim, Medtech); Muscle signals (EMGine, EMG); Health systems (MALLI, dtn-medical-mesh, Threadline). SIMULATION &amp; PLAY: Ports &amp; traffic (PortDB, PortSkylines, motorway-flow-sim); Games &amp; puzzles (SilentSolution, SSAP, linkedin-puzzle-solvers); Control &amp; tracking (Lunar-Lander, MouseSim); Rugby (RADL, phase-trace). ENGINEERING TOOLS: Code &amp; testing (RepoLens, MONTI, VibeSim, WarRoom); Encoding &amp; search (poly-compress, img-bezier-fit, Chromograph, AeroPacket, Ultrathink); GitHub profile (readme-svg-generator, JFrusher, JFrusher.github.io). LIFE &amp; COMMUNITY: Weddings (Knotwork, cadence, Brigade, Tableaux, Plaque, Toke, CardFolio); Faith (Manna, theos-engine); Teaching (STE-Lingo, DCE-Workshops, DCE-code-workshops); Home (OctoTrace, convert_heic)." width="860" /></div>
+
 <!-- PROJECTS:START -->
 ### Building now
 
