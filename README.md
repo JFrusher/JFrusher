@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 21 Dec 2026 | The wedding Wrapped has one picture with every figure, in story,... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 22 Dec 2026 | An order of service saved to the library stays a folded booklet (#320) |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **21 Dec 2026** - merged [Knotwork#285](https://github.com/JFrusher/Knotwork/pull/285) - RSVP links: settings slice and guest fields (phase 2)
-- **21 Dec 2026** - opened [Knotwork#286](https://github.com/JFrusher/Knotwork/pull/286) - Stationery gets a Save the date card and an Invitation
-- **21 Dec 2026** - merged [Knotwork#284](https://github.com/JFrusher/Knotwork/pull/284) - RSVP links: database and API (phase 1)
-- **21 Dec 2026** - merged [Knotwork#283](https://github.com/JFrusher/Knotwork/pull/283) - Wedding Wrapped: one picture with every figure, in three shapes
-- **21 Dec 2026** - merged [Knotwork#282](https://github.com/JFrusher/Knotwork/pull/282) - Couples get shareable pictures of their wedding after the day
+- **21 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Sign-in feedback prompt no longer opens while you are using the...
+- **22 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge main, taking version 0.10.1
+- **22 Dec 2026** - merged [Knotwork#320](https://github.com/JFrusher/Knotwork/pull/320) - An order of service saved to the library stays a folded booklet
+- **22 Dec 2026** - opened [Knotwork#321](https://github.com/JFrusher/Knotwork/pull/321) - Website is one of Knotwork's tools, and Charis can help with it from...
+- **22 Dec 2026** - merged [Knotwork#318](https://github.com/JFrusher/Knotwork/pull/318) - Designs in Stationery shows each design large first, in the order...
 <!-- ACTIVITY:END -->
 
 </details>
