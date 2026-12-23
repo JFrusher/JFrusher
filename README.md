@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 22 Dec 2026 | An order of service saved to the library stays a folded booklet (#320) |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 23 Dec 2026 | Buttons are where you look for them, big enough to press, and there... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **21 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Sign-in feedback prompt no longer opens while you are using the...
-- **22 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge main, taking version 0.10.1
-- **22 Dec 2026** - merged [Knotwork#320](https://github.com/JFrusher/Knotwork/pull/320) - An order of service saved to the library stays a folded booklet
-- **22 Dec 2026** - opened [Knotwork#321](https://github.com/JFrusher/Knotwork/pull/321) - Website is one of Knotwork's tools, and Charis can help with it from...
-- **22 Dec 2026** - merged [Knotwork#318](https://github.com/JFrusher/Knotwork/pull/318) - Designs in Stationery shows each design large first, in the order...
+- **23 Dec 2026** - opened [Knotwork#354](https://github.com/JFrusher/Knotwork/pull/354) - Say who makes Knotwork, why it is free and how to take your wedding...
+- **23 Dec 2026** - merged [Knotwork#353](https://github.com/JFrusher/Knotwork/pull/353) - Release 0.26.0
+- **23 Dec 2026** - merged [Knotwork#352](https://github.com/JFrusher/Knotwork/pull/352) - Buttons are where you look for them, big enough to press, and there...
+- **23 Dec 2026** - merged [Knotwork#351](https://github.com/JFrusher/Knotwork/pull/351) - Suppliers see their parts of the day, and couples see which photos...
+- **23 Dec 2026** - merged [Knotwork#350](https://github.com/JFrusher/Knotwork/pull/350) - Attach anything relevant to a job, and show it on a helper’s link
 <!-- ACTIVITY:END -->
 
 </details>
