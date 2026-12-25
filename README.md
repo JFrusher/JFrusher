@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 24 Dec 2026 | Planners see what needs them now across every client (#386) |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 25 Dec 2026 | Planners' pages can no longer be saved as public while showing... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **24 Dec 2026** - opened [Knotwork#387](https://github.com/JFrusher/Knotwork/pull/387) - Planners can start a new client’s wedding from their library
-- **24 Dec 2026** - merged [Knotwork#386](https://github.com/JFrusher/Knotwork/pull/386) - Planners see what needs them now across every client
-- **24 Dec 2026** - merged [Knotwork#385](https://github.com/JFrusher/Knotwork/pull/385) - Ready-made place cards print food icons, and a main course can go on...
-- **24 Dec 2026** - merged [Knotwork#381](https://github.com/JFrusher/Knotwork/pull/381) - Planners can keep track of enquiries and clients, with private notes,...
-- **23 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Credit the wedding photo to Sam and Esther Photography
+- **25 Dec 2026** - opened [Knotwork#425](https://github.com/JFrusher/Knotwork/pull/425) - The planner page now looks like the printed planner pack
+- **24 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Client records wait to load, stay still while saving, and take long...
+- **25 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Planners find couples, see shared dates, call, text and reuse...
+- **25 Dec 2026** - merged [Knotwork#423](https://github.com/JFrusher/Knotwork/pull/423) - Planners' pages can no longer be saved as public while showing nothing
+- **23 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Joining your partner offers to delete your empty wedding even after...
 <!-- ACTIVITY:END -->
 
 </details>
