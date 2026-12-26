@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 25 Dec 2026 | Planners' pages can no longer be saved as public while showing... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 26 Dec 2026 | The seating engine is part of the MIT package, as... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **25 Dec 2026** - opened [Knotwork#425](https://github.com/JFrusher/Knotwork/pull/425) - The planner page now looks like the printed planner pack
-- **24 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Client records wait to load, stay still while saving, and take long...
-- **25 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Planners find couples, see shared dates, call, text and reuse...
-- **25 Dec 2026** - merged [Knotwork#423](https://github.com/JFrusher/Knotwork/pull/423) - Planners' pages can no longer be saved as public while showing nothing
-- **23 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Joining your partner offers to delete your empty wedding even after...
+- **26 Dec 2026** - merged [Knotwork#462](https://github.com/JFrusher/Knotwork/pull/462) - The seating engine is part of the MIT package
+- **25 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Publish the data contract to npm, signed, with a parts list (#448)
+- **26 Dec 2026** - merged [Knotwork#461](https://github.com/JFrusher/Knotwork/pull/461) - Tick a guest as a child, and suppliers with your numbers see how many
+- **26 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A supplier's link can show guest numbers and the whole running order...
+- **26 Dec 2026** - merged [Knotwork#460](https://github.com/JFrusher/Knotwork/pull/460) - A new client's wedding keeps what was picked from the library
 <!-- ACTIVITY:END -->
 
 </details>
