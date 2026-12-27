@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 26 Dec 2026 | The seating engine is part of the MIT package, as... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 27 Dec 2026 | A release changes the live database before the new code goes live... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **26 Dec 2026** - merged [Knotwork#462](https://github.com/JFrusher/Knotwork/pull/462) - The seating engine is part of the MIT package
-- **25 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Publish the data contract to npm, signed, with a parts list (#448)
-- **26 Dec 2026** - merged [Knotwork#461](https://github.com/JFrusher/Knotwork/pull/461) - Tick a guest as a child, and suppliers with your numbers see how many
-- **26 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A supplier's link can show guest numbers and the whole running order...
-- **26 Dec 2026** - merged [Knotwork#460](https://github.com/JFrusher/Knotwork/pull/460) - A new client's wedding keeps what was picked from the library
+- **26 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Try couple, planner, venue and supplier side by side with one command...
+- **27 Dec 2026** - merged [Knotwork#490](https://github.com/JFrusher/Knotwork/pull/490) - A release changes the live database before the new code goes live
+- **27 Dec 2026** - opened [Knotwork#497](https://github.com/JFrusher/Knotwork/pull/497) - The Privacy Policy says the same things in half the words
+- **27 Dec 2026** - opened [Knotwork#496](https://github.com/JFrusher/Knotwork/pull/496) - Sign-in can check you are a person, ready for Supabase captcha
+- **27 Dec 2026** - merged [Knotwork#492](https://github.com/JFrusher/Knotwork/pull/492) - Users can report a Charis problem from under her answer
 <!-- ACTIVITY:END -->
 
 </details>
