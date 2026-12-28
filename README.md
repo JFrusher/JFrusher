@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 27 Dec 2026 | A release changes the live database before the new code goes live... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 28 Dec 2026 | Planners see their weddings sooner, and an empty library says what to... |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 | [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **26 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Try couple, planner, venue and supplier side by side with one command...
-- **27 Dec 2026** - merged [Knotwork#490](https://github.com/JFrusher/Knotwork/pull/490) - A release changes the live database before the new code goes live
-- **27 Dec 2026** - opened [Knotwork#497](https://github.com/JFrusher/Knotwork/pull/497) - The Privacy Policy says the same things in half the words
-- **27 Dec 2026** - opened [Knotwork#496](https://github.com/JFrusher/Knotwork/pull/496) - Sign-in can check you are a person, ready for Supabase captcha
-- **27 Dec 2026** - merged [Knotwork#492](https://github.com/JFrusher/Knotwork/pull/492) - Users can report a Charis problem from under her answer
+- **27 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Fix 17 broken promises to couples, planners, venues and suppliers...
+- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Stop agents changing the database by hand, and say what each change...
+- **28 Dec 2026** - merged [Knotwork#543](https://github.com/JFrusher/Knotwork/pull/543) - Planners see their weddings sooner, and an empty library says what to...
+- **28 Dec 2026** - merged [Knotwork#542](https://github.com/JFrusher/Knotwork/pull/542) - A partner can have more than one mum or dad
+- **28 Dec 2026** - merged [Knotwork#541](https://github.com/JFrusher/Knotwork/pull/541) - Boxes and Group shots open on the first box or shot
 <!-- ACTIVITY:END -->
 
 </details>
