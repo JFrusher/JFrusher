@@ -107,20 +107,20 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 28 Dec 2026 | Planners see their weddings sooner, and an empty library says what to... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 29 Dec 2026 | The guide says how to check the urgent release route still works... |
+| [Portfolio](https://github.com/JFrusher/Portfolio) | 28 Dec 2026 | Initial commit |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
-| [RepoLens](https://github.com/JFrusher/RepoLens) | 16 Dec 2026 | Merge pull request #1 from JFrusher/claude/ecstatic-meitner-4httvh |
 <!-- NOW:END -->
 
 <details>
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **27 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Fix 17 broken promises to couples, planners, venues and suppliers...
-- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Stop agents changing the database by hand, and say what each change...
-- **28 Dec 2026** - merged [Knotwork#543](https://github.com/JFrusher/Knotwork/pull/543) - Planners see their weddings sooner, and an empty library says what to...
-- **28 Dec 2026** - merged [Knotwork#542](https://github.com/JFrusher/Knotwork/pull/542) - A partner can have more than one mum or dad
-- **28 Dec 2026** - merged [Knotwork#541](https://github.com/JFrusher/Knotwork/pull/541) - Boxes and Group shots open on the first box or shot
+- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A guest seat link that could not be read is tried again after your...
+- **29 Dec 2026** - merged [Knotwork#558](https://github.com/JFrusher/Knotwork/pull/558) - Say how to check the urgent release route
+- **29 Dec 2026** - merged [Knotwork#557](https://github.com/JFrusher/Knotwork/pull/557) - Charis knows how the tables are laid and can lay them, and the Binder...
+- **29 Dec 2026** - merged [Knotwork#534](https://github.com/JFrusher/Knotwork/pull/534) - Release once a week, early on Monday
+- **29 Dec 2026** - merged [Knotwork#555](https://github.com/JFrusher/Knotwork/pull/555) - Couples can send their venue one document with the room, every table...
 <!-- ACTIVITY:END -->
 
 </details>
