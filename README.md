@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A guest seat link that could not be read is tried again after your...
+- **29 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A failed Monday release now says it will not retry for a week
+- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bring the branch up to date with main
+- **28 Dec 2026** - pushed to [Portfolio](https://github.com/JFrusher/Portfolio) - Link Port Skylines to its repository
 - **29 Dec 2026** - merged [Knotwork#558](https://github.com/JFrusher/Knotwork/pull/558) - Say how to check the urgent release route
 - **29 Dec 2026** - merged [Knotwork#557](https://github.com/JFrusher/Knotwork/pull/557) - Charis knows how the tables are laid and can lay them, and the Binder...
-- **29 Dec 2026** - merged [Knotwork#534](https://github.com/JFrusher/Knotwork/pull/534) - Release once a week, early on Monday
-- **29 Dec 2026** - merged [Knotwork#555](https://github.com/JFrusher/Knotwork/pull/555) - Couples can send their venue one document with the room, every table...
 <!-- ACTIVITY:END -->
 
 </details>
