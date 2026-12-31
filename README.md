@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 29 Dec 2026 | The guide says how to check the urgent release route still works... |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 31 Dec 2026 | Bump the minor-and-patch group with 7 updates (#562) |
 | [Portfolio](https://github.com/JFrusher/Portfolio) | 28 Dec 2026 | Initial commit |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
+- **30 Dec 2026** - merged [Knotwork#561](https://github.com/JFrusher/Knotwork/pull/561) - Use live origin for shared links on legacy hosts
+- **30 Dec 2026** - merged [Knotwork#560](https://github.com/JFrusher/Knotwork/pull/560) - Enable Sentry Session Replay in browser error reporting
 - **29 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A failed Monday release now says it will not retry for a week
 - **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bring the branch up to date with main
 - **28 Dec 2026** - pushed to [Portfolio](https://github.com/JFrusher/Portfolio) - Link Port Skylines to its repository
-- **29 Dec 2026** - merged [Knotwork#558](https://github.com/JFrusher/Knotwork/pull/558) - Say how to check the urgent release route
-- **29 Dec 2026** - merged [Knotwork#557](https://github.com/JFrusher/Knotwork/pull/557) - Charis knows how the tables are laid and can lay them, and the Binder...
 <!-- ACTIVITY:END -->
 
 </details>
