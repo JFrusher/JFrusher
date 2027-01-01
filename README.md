@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
+- **30 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #560 from JFrusher/feat/sentry-session-replay
 - **30 Dec 2026** - merged [Knotwork#561](https://github.com/JFrusher/Knotwork/pull/561) - Use live origin for shared links on legacy hosts
 - **30 Dec 2026** - merged [Knotwork#560](https://github.com/JFrusher/Knotwork/pull/560) - Enable Sentry Session Replay in browser error reporting
 - **29 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A failed Monday release now says it will not retry for a week
 - **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bring the branch up to date with main
-- **28 Dec 2026** - pushed to [Portfolio](https://github.com/JFrusher/Portfolio) - Link Port Skylines to its repository
 <!-- ACTIVITY:END -->
 
 </details>
