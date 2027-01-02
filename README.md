@@ -107,7 +107,7 @@ Research benches: small projects to test an idea or see how far something goes.
 <!-- NOW:START -->
 | Repository | Last push | Latest commit |
 | --- | --- | --- |
-| [Knotwork](https://github.com/JFrusher/Knotwork) | 31 Dec 2026 | Bump the minor-and-patch group with 7 updates (#562) |
+| [Knotwork](https://github.com/JFrusher/Knotwork) | 2 Jan 2027 | Name cards, menus and table cards are drawn at the size Stationery... |
 | [Portfolio](https://github.com/JFrusher/Portfolio) | 28 Dec 2026 | Initial commit |
 | [EMGine](https://github.com/JFrusher/EMGine) | 16 Dec 2026 | Merge pull request #3 from JFrusher/claude/awesome-meitner-slo8x7 |
 <!-- NOW:END -->
@@ -116,11 +116,11 @@ Research benches: small projects to test an idea or see how far something goes.
 <summary><b>Recent activity</b></summary>
 
 <!-- ACTIVITY:START -->
-- **30 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Merge pull request #560 from JFrusher/feat/sentry-session-replay
-- **30 Dec 2026** - merged [Knotwork#561](https://github.com/JFrusher/Knotwork/pull/561) - Use live origin for shared links on legacy hosts
-- **30 Dec 2026** - merged [Knotwork#560](https://github.com/JFrusher/Knotwork/pull/560) - Enable Sentry Session Replay in browser error reporting
-- **29 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - A failed Monday release now says it will not retry for a week
-- **28 Dec 2026** - pushed to [Knotwork](https://github.com/JFrusher/Knotwork) - Bring the branch up to date with main
+- **2 Jan 2027** - merged [Knotwork#591](https://github.com/JFrusher/Knotwork/pull/591) - Name cards, menus and table cards are drawn at the size Stationery...
+- **2 Jan 2027** - opened [Knotwork#592](https://github.com/JFrusher/Knotwork/pull/592) - Lunch and dinner can be seated separately, for the same guests
+- **2 Jan 2027** - merged [Knotwork#590](https://github.com/JFrusher/Knotwork/pull/590) - A wedding can safely hold a second sitting, such as dinner in another...
+- **2 Jan 2027** - merged [Knotwork#589](https://github.com/JFrusher/Knotwork/pull/589) - Tablecloths and napkins start in your colours from Our style
+- **2 Jan 2027** - merged [Knotwork#587](https://github.com/JFrusher/Knotwork/pull/587) - Seating can be pointed at a room that is not the couple's wedding
 <!-- ACTIVITY:END -->
 
 </details>
